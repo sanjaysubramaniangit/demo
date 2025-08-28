@@ -1,0 +1,4 @@
+body { font-family:sans-serif; text-align:center; }
+header, footer { background:#333; color:#fff; padding:10px; }
+.btn { padding:10px 20px; background:dodgerblue; color:#fff; border:none; cursor:pointer; }
+.btn:hover { background:darkblue; }
